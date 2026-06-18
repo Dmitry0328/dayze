@@ -1,0 +1,49 @@
+# DayZ server binaries and vanilla data
+/DayZServer_x64.exe
+/*.dll
+/addons/
+/appcache/
+/battleye/
+/config/
+/docs/
+/dta/
+/keys/
+/sakhal/
+/server_manager/
+/steam_appid.txt
+/dayz.gproj
+/dayzsetting.xml
+
+# Third-party mods
+/@*/
+!/@VilnyiZSelaPVE/
+!/@VilnyiZSelaPVE/**
+
+# Runtime data, logs, profiles, and storage
+/logs/
+/profiles/
+/mpmissions/dayzOffline.enoch/
+/mpmissions/dayzOffline.sakhal/
+/mpmissions/**/storage_*/
+*.log
+*.RPT
+*.ADM
+*.mdmp
+crash_*.log
+FROZEN_*.mdmp
+
+# Build output / packed artifacts
+/Build/
+*.pbo
+*.bisign
+!/@VilnyiZSelaPVE/addons/
+!/@VilnyiZSelaPVE/addons/*.pbo
+!/@VilnyiZSelaPVE/addons/*.bisign
+
+# Local tooling state
+/.agents/
+/.codex/
+
+# Local secrets / admin lists
+/whitelist.txt
+/ban.txt
